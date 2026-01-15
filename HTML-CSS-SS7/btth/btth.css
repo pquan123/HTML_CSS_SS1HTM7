@@ -1,0 +1,134 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+     line-height: 1.6;
+}
+.infor{
+    background: linear-gradient(#0b2a59, #1a73e8);
+    padding: 30px 80px;
+}
+.infor .in{
+    width: 230px;
+    text-align: center;
+    padding: 7px;
+    border: 1px solid #dbdbdb;
+    border-radius: 10px;
+    color: #fff;
+}
+h1{
+    width: 1000px;
+    color: white;
+    padding: 7px;
+    font-weight: bold;
+}
+p{
+    color: white;
+    max-width: 600px;
+}
+.buttonn{
+    display: flex;
+    gap: 16px;
+    padding: 20px;
+}
+.one{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 500px;
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: #fff;
+    font-weight: 600;
+}
+.one:hover{
+     background: linear-gradient(135deg, #2563eb, #1d4ed8);
+     transform: translateY(-1px);
+}
+.tone{
+    display: flex;
+    gap: 16px;
+    flex-direction: column;
+    gap:0px;
+}
+.tone .name{
+    width: 180px;
+    padding: 20px 25px;
+    border-radius: 20px;
+    background: linear-gradient(180deg, #3a5379, #7d95b9);
+    color: #fff;
+}
+.tone .name h2{
+    margin: 0;
+    font-size: 30px;
+    font-weight: 600;
+}
+.tone .name p{
+    margin-top: 5px;
+    font-size: 15px;
+
+}
+.name:hover{
+    transform: translateY(-1px);
+}
+.content{
+    padding: 50px 50px ;
+ margin: 40px auto;
+}
+.niu{
+    color: #4b5c6b;
+    padding: 10px 0px;
+    font-size: 13px;
+}
+.footer{
+     padding: 60px 50px ;
+    max-width: 900px;
+    background: #fff;
+    border-radius: 20px;
+    padding: 28px 32px;
+    border: 1px solid #e6eef8;
+    transform: translateX(-1px);
+}
+.footer-head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer h3{
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: #0b2a59;
+}
+.hot{
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #1e6fe8;
+    background: #eaf2ff;
+    border: 1px solid #bcd6ff;
+}
+.footer .nun{
+    padding-left: 20px;
+    margin-bottom: 16px;
+}
+
+.footer .nun li{
+    margin-bottom: 8px;
+    color: #2c3e50;
+}
+.xemgia{
+    display: flex;
+    transition:0.3s ;
+    text-decoration: none;
+    color: #1800ec;
+}
+.xemgia:hover{
+    transform: translateX(2px);
+}
+.cuoi{
+    color:black;
+     padding: 50px 50px ;
+    font-size: 12px;
+}
